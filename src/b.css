@@ -1,0 +1,189 @@
+/* General layout */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #111;
+  color: #f5f5f5;
+}
+
+/* Header */
+.omdb-header {
+  background: #000;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #fff;
+}
+
+.brand {
+  color: #fff;
+  font-size: 1.5rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.omdb-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #aaa;
+}
+
+/* Search bar */
+.search-form {
+  display: flex;
+  justify-content: center;
+  margin: 30px auto;
+  gap: 10px;
+  max-width: 600px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  background: #000;
+  color: #fff;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #aaa;
+}
+
+.search-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #fff;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-btn:hover {
+  background: #aaa;
+}
+
+/* Movie cards */
+.movies-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  padding: 20px;
+}
+
+.movie-card {
+  background: #000;
+  border: 1px solid #fff;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+  width: 180px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.movie-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 6px 15px rgba(255, 255, 255, 0.1);
+}
+
+.movie-poster {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.movie-title {
+  margin: 10px 0 4px;
+  font-size: 1rem;
+}
+
+.movie-year {
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.movie-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Buttons */
+.fav-btn,
+.back-btn {
+  padding: 8px 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #fff;
+  color: #000;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.fav-btn:hover,
+.back-btn:hover {
+  background: #aaa;
+}
+
+/* Movie Detail */
+.movie-detail {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.detail-wrapper {
+  display: flex;
+  gap: 30px;
+  max-width: 1000px;
+  flex-wrap: wrap;
+}
+
+.detail-poster {
+  width: 300px;
+  border-radius: 10px;
+  border: 2px solid #fff;
+}
+
+.detail-info {
+  max-width: 600px;
+}
+
+.detail-info h1 {
+  margin-top: 0;
+  font-size: 2rem;
+}
+
+/* Feedback messages */
+.error {
+  text-align: center;
+  color: red;
+  padding: 20px;
+}
+
+.loading {
+  text-align: center;
+  color: #fff;
+  padding: 20px;
+}
+
+.no-results {
+  text-align: center;
+  color: #aaa;
+  padding: 20px;
+}

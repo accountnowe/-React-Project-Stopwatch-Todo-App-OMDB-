@@ -1,0 +1,143 @@
+/* a.css — App-wide black & white theme to match b.css (OMDB) */
+
+/* Base */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+
+:root {
+  --bg: #0d0d0d;
+  --surface: #0a0a0a;
+  --panel: #070707;
+  --fg: #f5f5f5;
+  --muted: #bdbdbd;
+  --accent: #ffffff;
+  --line: rgba(255,255,255,0.08);
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: linear-gradient(180deg, var(--bg), #050505);
+  color: var(--fg);
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+}
+
+/* App shell */
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+/* Header */
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 28px;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+  backdrop-filter: blur(6px);
+}
+
+.brand-wrap {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.app-brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+  background: #000;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 800;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+  border: 1px solid var(--line);
+}
+
+.app-title {
+  font-size: 1.05rem;
+  color: var(--fg);
+  font-weight: 600;
+}
+
+/* Navigation */
+.app-nav {
+  display: flex;
+  gap: 14px;
+}
+
+.nav-link {
+  color: var(--muted);
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: transform .16s ease, color .16s ease, background .16s ease;
+  border: 1px solid transparent;
+}
+
+.nav-link:hover {
+  color: var(--fg);
+  background: rgba(255,255,255,0.03);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.6);
+}
+
+/* Main area */
+.app-main {
+  flex: 1;
+  padding: 28px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.home-panel {
+  max-width: 980px;
+  width: 100%;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005));
+  border: 1px solid var(--line);
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 12px 36px rgba(0,0,0,0.6);
+}
+
+.home-panel h2 {
+  margin: 0 0 8px;
+  font-size: 1.8rem;
+  color: var(--fg);
+}
+
+.home-sub {
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+/* Footer */
+.app-footer {
+  padding: 14px 20px;
+  text-align: center;
+  border-top: 1px solid var(--line);
+  background: linear-gradient(0deg, rgba(255,255,255,0.01), transparent);
+  color: var(--muted);
+}
+
+/* Responsive */
+@media (max-width: 880px) {
+  .app-header { padding: 12px 16px; }
+  .app-main { padding: 18px; }
+  .home-panel { padding: 20px; }
+  .nav-link { padding: 8px 10px; font-size: 0.95rem; }
+}
